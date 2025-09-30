@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO Do List</title>
+  </head>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: beige;
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      background-color: white;
+      padding: 20px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    #taskInput {
+      padding: 8px;
+      width: 60%;
+    }
+
+    #addBtn {
+      padding: 8px 12px;
+      margin: 10px 5px;
+      cursor: pointer;
+    }
+
+    li {
+      margin: 8px 0;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      padding: 6px;
+      background-color: darkkhaki;
+      border-radius: 5px;
+    }
+
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <h1>Simple To-Do App</h1>
+      <input type="text" id="taskInput" placeholder="Enter a task" />
+      <button id="addBtn">Add task</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <script src="toDoList.js"></script>
+  </body>
+</html>
